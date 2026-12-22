@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101713" />
+    <meta
+      name="description"
+      content="Meet Silo-Chute Archimedes, a 2D logic puzzle about planning the perfect route."
+    />
+    <title>Silo-Chute Archimedes — A Logic Puzzle in Motion</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="intro">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Silo-Chute Archimedes home">
+          <span class="wordmark-mark" aria-hidden="true">S</span>
+          <span>SILO<span class="wordmark-dash">—</span>CHUTE</span>
+        </a>
+        <span class="chapter-label"><span class="status-dot"></span> A PUZZLE IN MOTION</span>
+      </header>
+
+      <section class="hero" aria-labelledby="game-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>01</span> &nbsp; THE SETUP</p>
+          <h1 id="game-title">Silo-Chute<br /><span>Archimedes</span></h1>
+          <p class="lede">
+            A 2D logic puzzle where a little planning can move a lot of weight.
+          </p>
+          <p class="description">
+            Guide each load from silo to target by arranging the chutes, switches,
+            and counterweights in just the right order. Think it through before
+            gravity takes over.
+          </p>
+          <button class="intro-button" id="reveal-button" type="button" aria-expanded="false" aria-controls="challenge-note">
+            <span>Meet the challenge</span>
+            <span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <div class="challenge-note" id="challenge-note" hidden>
+            <span class="note-label">YOUR FIRST QUESTION</span>
+            <p>Can you make one carefully planned route do the work of many?</p>
+          </div>
+          <p class="hint"><span aria-hidden="true">↳</span> No reflexes required. Just a good plan.</p>
+        </div>
+
+        <div class="machine" aria-label="Animated illustration of a ball travelling through a silo and chute">
+          <div class="machine-caption">
+            <span>THE GRAVITY WORKS</span>
+            <span class="caption-index">FIG. 01</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="machine-canvas" role="img" aria-label="A brass ball rolls from a silo down a series of chutes toward a target"></canvas>
+            <div class="canvas-fallback" aria-hidden="true">
+              <span class="fallback-ball"></span>
+              <span class="fallback-target"></span>
+            </div>
+          </div>
+          <div class="machine-footer">
+            <span><i class="legend-ball"></i> THE LOAD</span>
+            <span><i class="legend-line"></i> YOUR ROUTE</span>
+            <span>PLAN <b>→</b> RELEASE</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bottomline">
+        <span>OBSERVE THE SYSTEM. SOLVE THE ROUTE.</span>
+        <span class="bottom-right">A LOGIC GAME ABOUT CAUSE &amp; EFFECT <span>✳</span></span>
+      </footer>
+    </main>
+  </body>
+</html>
